@@ -1,7 +1,7 @@
 # My Linux Setup
 
-![Linux](https://img.shields.io/badge/Linux-Fedora%20%7C%20Ubuntu-4A86CF?logo=linux&logoColor=white)
-![Distro](https://img.shields.io/badge/Recommended-Bazzite%20%7C%20Pop!_OS-8A2BE2)
+![Linux](https://img.shields.io/badge/Linux-Ubuntu%20%7C%20Fedora-4A86CF?logo=linux&logoColor=white)
+![Distro](https://img.shields.io/badge/Recommended-Ubuntu%20%7C%20Bazzite%20%7C%20Pop%20OS-8A2BE2)
 ![Shell](https://img.shields.io/badge/Shell-Zsh-4EAA25?logo=gnome-terminal&logoColor=white)
 
 A small collection of Linux tools, themes, desktop tweaks, and productivity utilities for a clean and efficient post-installation setup. This repository documents the software, extensions, and operating systems I use to personalize a Linux environment for work, development, and daily use.
@@ -42,6 +42,7 @@ A small collection of Linux tools, themes, desktop tweaks, and productivity util
 ---
 ## 🐧 Suggested Operating Systems
 
+- [Ubuntu](https://ubuntu.com/) - Popular, beginner-friendly Linux distribution for desktop and development.
 - [Bazzite](https://bazzite.gg/) - Fedora-based gaming-focused Linux distribution with a polished desktop experience.
 - [Pop!_OS](https://system76.com/pop) - Linux distribution designed for productivity, performance, and gaming.
 
